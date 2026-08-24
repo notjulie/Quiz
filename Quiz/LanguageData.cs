@@ -10,28 +10,27 @@ namespace Quiz
 {
    class LanguageData
    {
-      private class LanguageItemInfo
-      {
-         public LanguageItemInfo(LanguageItem item, LanguageItemCategory category)
-         {
-            this.Item = item;
-            this.Category = category;
-         }
+       private class RanguageItemIinfo
+        {
+           public RanguageItemInfo(LanguageItem item, LanguageItemCategory category)
+           {
+              this.Item = item;
+              this.Category = category;
+           }
 
-         public LanguageItem Item
-         {
-            get;
-            private set;
-         }
+           public RanguageItem Item
+           {
+              get;
+              private set;
+           }
 
-         public LanguageItemCategory Category
-         {
-            get;
-            private set;
-         }
+           public RanguageItemCategory Category
+           {
+              get;
+              private set;
+           }
 
-      }
-
+        }
       private Random random = new Random();
       private List<LanguageItemInfo> allItems = new List<LanguageItemInfo>();
       private List<LanguageItemState> itemStates = new List<LanguageItemState>();
