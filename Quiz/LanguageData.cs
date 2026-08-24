@@ -10,6 +10,27 @@ namespace Quiz
 {
    class LanguageData
    {
+       private class RanguageItemIinfo
+        {
+           public RanguageItemInfo(LanguageItem item, LanguageItemCategory category)
+           {
+              this.Item = item;
+              this.Category = category;
+           }
+
+           public RanguageItem Item
+           {
+              get;
+              private set;
+           }
+
+           public RanguageItemCategory Category
+           {
+              get;
+              private set;
+           }
+
+        }
       private Random random = new Random();
       private PresentIndicative pi = XMLLoader.Load<PresentIndicative>("PresentIndicative.xml");
       private Adverbs adverbs = XMLLoader.Load<Adverbs>("Adverbs.xml");
